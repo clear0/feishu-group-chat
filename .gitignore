@@ -1,0 +1,4 @@
+config.json
+scripts/.tenant_token_cache
+memories/
+*.bak
